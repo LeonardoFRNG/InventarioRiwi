@@ -6,6 +6,8 @@ nombre = input("Ingrese el nombre del producto: ")
 while True:
     try: #con try intentamos hasta que ingresemos un valor true
         precio = float(input("Ingrese el precio del producto: "))
+        if precio < 0:
+            print("El precio no puede ser negativo")
         break
     except: #aca lo que hacemos es que si ponemos un valor incorrcto el muestra este mensaje.
         print("El precio es invalido, Ingrese un valor correcto.")
@@ -13,6 +15,8 @@ while True:
 while True:
     try:
         cantidad = int(input("Ingrese la cantidad del producto: "))
+        if cantidad < 0:
+            print("La cantidad no puede ser negativa")
         break
     except:
         print("La cantidad es invalida, Ingrese un valor correcto.")
